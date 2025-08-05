@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Off The Wall Raw</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      color: #f4f4f4;
+      font-family: 'Anton', sans-serif;
+    }
+    header {
+      background: #b30000;
+      padding: 20px;
+      text-align: center;
+      font-size: 2.5rem;
+    }
+    .hero {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .button {
+      background: #fff;
+      color: #000;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    .section {
+      padding: 40px 20px;
+    }
+    .episode {
+      background: #222;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 5px;
+    }
+    footer {
+      background: #000;
+      color: #888;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    OFF THE WALL RAW
+  </header>
+  <div class="hero">
+    <h2>Raw. Real. Ridiculous.</h2>
+    <p>Unfiltered comedy & talk — nothing's off limits.</p>
+    <button class="button">Play Latest Episode</button>
+  </div>
+  <div class="section">
+    <h2>Recent Episodes</h2>
+    <div class="episode">
+      <h3>Episode 1: Coming Soon</h3>
+      <p>Aliens, Tinder fails, and raccoons in the Walmart lot. The madness begins.</p>
+    </div>
+    <!-- More episodes will go here -->
+  </div>
+  <footer>
+    © 2025 Off The Wall Raw Podcast | Built with 🔥 by ChatGPT
+  </footer>
+</body>
+</html>
